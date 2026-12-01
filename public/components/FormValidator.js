@@ -1,4 +1,4 @@
-import { defaultFormConfig } from "../utils/constants";
+import { defaultFormConfig } from "../utils/constants.js";
 /* valida los campos y habilita o deshabilita los botones. */
 export class FormValidator {
     constructor(config, formElement) {
