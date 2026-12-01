@@ -29,6 +29,7 @@ const handleLikeClick = async (
     await api.changeLikeCardStatus(cardId, isLiked);
   } catch (err) {
     console.error("Error al cambiar el estado del like:", err);
+    throw err;
   }
 };
 
